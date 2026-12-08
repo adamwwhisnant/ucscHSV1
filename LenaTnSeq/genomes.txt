@@ -1,5 +1,6 @@
 genome BB3800_ONTseq_MasterPolished
 trackDb trackDb.txt
+groups groups.txt
 twoBitPath BK012101_Master_Polished.2bit
 description HSV-1 17+ dRLS BAC (BB3800 ONT Master Polished, 147,048 bp)
 organism Human alphaherpesvirus 1
