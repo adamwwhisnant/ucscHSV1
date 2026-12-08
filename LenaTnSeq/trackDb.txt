@@ -1,0 +1,101 @@
+track cds
+bigDataUrl cds.bb
+shortLabel CDS
+longLabel HSV-1 Coding Sequences (CDS)
+type bigBed 12
+itemRgb on
+visibility pack
+priority 1
+
+track mrnas
+bigDataUrl mrnas.bb
+shortLabel mRNAs
+longLabel HSV-1 Transcripts (mRNAs)
+type bigBed 12
+itemRgb on
+visibility squish
+priority 2
+
+track tnseq_cpm
+compositeTrack on
+shortLabel Tn-Seq CPM
+longLabel HSV-1 dRLS Tn-Seq Insertion Coverage (CPM)
+type bigWig 0 100000
+autoScale off
+viewLimits 0:500
+maxHeightPixels 100:45:16
+graphTypeDefault bar
+visibility full
+priority 3
+
+    track MuA1_2kb_BAC
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA1-2kb-BAC_cpm.bw
+    shortLabel MuA1-2kb BAC
+    longLabel HSV-1dRLS-MuA1-2kb BAC Input (CPM)
+    type bigWig
+    color 31,119,180
+    priority 1
+
+    track MuA1_2kb_p2
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA1-2kb-p2_cpm.bw
+    shortLabel MuA1-2kb p2
+    longLabel HSV-1dRLS-MuA1-2kb Passage 2 (CPM)
+    type bigWig
+    color 44,160,44
+    priority 2
+
+    track MuA1_2kb_p3
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA1-2kb-p3_cpm.bw
+    shortLabel MuA1-2kb p3
+    longLabel HSV-1dRLS-MuA1-2kb Passage 3 (CPM)
+    type bigWig
+    color 255,127,14
+    priority 3
+
+    track MuA1_2kb_p4
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA1-2kb-p4_cpm.bw
+    shortLabel MuA1-2kb p4
+    longLabel HSV-1dRLS-MuA1-2kb Passage 4 (CPM)
+    type bigWig
+    color 214,39,40
+    priority 4
+
+    track MuA161bp_BAC
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA161bp-BAC_cpm.bw
+    shortLabel MuA161bp BAC
+    longLabel HSV-1dRLS-MuA161bp BAC Input (CPM)
+    type bigWig
+    color 31,119,180
+    priority 5
+
+    track MuA161bp_p2
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA161bp-p2_cpm.bw
+    shortLabel MuA161bp p2
+    longLabel HSV-1dRLS-MuA161bp Passage 2 (CPM)
+    type bigWig
+    color 44,160,44
+    priority 6
+
+    track MuA161bp_p3
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA161bp-p3_cpm.bw
+    shortLabel MuA161bp p3
+    longLabel HSV-1dRLS-MuA161bp Passage 3 (CPM)
+    type bigWig
+    color 255,127,14
+    priority 7
+
+    track MuA161bp_p4
+    parent tnseq_cpm
+    bigDataUrl bigwigs/HSV-1dRLS-MuA161bp-p4_cpm.bw
+    shortLabel MuA161bp p4
+    longLabel HSV-1dRLS-MuA161bp Passage 4 (CPM)
+    type bigWig
+    color 214,39,40
+    priority 8
