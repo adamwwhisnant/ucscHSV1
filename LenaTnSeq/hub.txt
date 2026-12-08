@@ -1,0 +1,5 @@
+hub HSV1_dRLS_TnSeq
+shortLabel HSV-1 dRLS Tn-Seq
+longLabel HSV-1 17+ dRLS Transposon Essentiality Passaging (BAC, p2, p3, p4)
+genomesFile genomes.txt
+email whisnant.adam@mh-hannover.de
